@@ -1,0 +1,8 @@
+/* Sonic World - Finale mode */
+body.fin #title,body.fin #hint,body.fin #ask,body.fin #card,body.fin #finR{display:none!important}
+body.fin .tag{opacity:0!important;pointer-events:none!important}
+#finX{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:7;display:none;padding:10px 24px;background:rgba(7,28,25,.92);border:3px solid var(--gold);box-shadow:0 0 0 3px #04130f,0 0 30px -4px #f0b64a;color:var(--gold);font:700 clamp(18px,3.6vw,24px) 'Pixelify Sans','Handjet',monospace;letter-spacing:.1em;cursor:pointer;white-space:nowrap}
+#finX:focus-visible,#finR:focus-visible{outline:2px solid #fff;outline-offset:3px}
+#finR{position:fixed;right:calc(14px + env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:5;padding:10px 16px;background:rgba(7,28,25,.9);border:2px solid var(--gold);outline:1px solid rgba(240,182,74,.3);outline-offset:3px;color:var(--gold);font:700 18px 'Pixelify Sans','Handjet',monospace;cursor:pointer;box-shadow:0 0 18px -2px #f0b64a;opacity:0;pointer-events:none;transition:opacity .6s}
+#finR.on{opacity:1;pointer-events:auto}
+html[lang=ar] #finX{font-size:clamp(24px,4.4vw,30px)}html[lang=ar] #finR{font-size:23px}

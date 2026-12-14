@@ -1,0 +1,21 @@
+/* Sonic World - Sky view: title, island tags, hint, island card */
+#title{position:fixed;left:0;right:0;top:calc(16px + env(safe-area-inset-top,0px));text-align:center;pointer-events:none}
+#title h1{margin:0;font:700 clamp(34px,7.4vw,66px)/1 'Cinzel','Aref Ruqaa',Georgia,serif;letter-spacing:.16em;background:linear-gradient(#fff2b8,#f0b64a 55%,#a8641e);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 0 #3a1f08) drop-shadow(0 0 22px rgba(255,180,60,.5))}
+#title p{margin:12px 0 0;font-size:clamp(16px,2.4vw,21px);font-style:italic;color:var(--soft);text-shadow:0 1px 8px #04130f,0 0 14px #04130f}
+#title p::before,#title p::after{content:'\25C6';margin:0 .9em;font-size:.55em;color:var(--gold);font-style:normal}
+.tag{position:fixed;left:0;top:0;display:flex;flex-direction:column;align-items:center;padding:0;border:0;background:none;color:var(--ink);cursor:pointer;transition:opacity .6s;white-space:nowrap}
+.tag span{padding:6px 16px 5px;background:var(--stone);border:1px solid var(--a);border-radius:3px;outline:1px solid rgba(240,182,74,.3);outline-offset:3px;font:700 clamp(12px,2.2vw,15px) 'Cinzel','Reem Kufi',Georgia,serif;letter-spacing:.14em;box-shadow:0 0 18px -2px var(--a);backdrop-filter:blur(4px)}
+.tag i{width:11px;height:11px;margin-top:9px;transform:rotate(45deg);background:var(--a);box-shadow:0 0 14px 4px var(--a);animation:tw 3s ease-in-out infinite}
+.tag::after{content:'';width:1px;height:36px;margin-top:4px;background:linear-gradient(var(--a),transparent)}
+.tag:focus-visible,#back:focus-visible{outline:2px solid #fff;outline-offset:4px}
+@keyframes tw{50%{opacity:.5;box-shadow:0 0 5px 1px var(--a)}}
+#hint{position:fixed;left:0;right:0;bottom:calc(18px + env(safe-area-inset-bottom,0px));text-align:center;font-size:19px;font-style:italic;color:var(--soft);text-shadow:0 1px 8px #04130f,0 0 14px #04130f;pointer-events:none;padding:0 12px;transition:opacity .5s}
+#card{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);width:min(480px,calc(100% - 40px));box-sizing:border-box;padding:28px 30px 18px;text-align:center;border-radius:4px;border:1px solid rgba(240,182,74,.75);outline:1px solid rgba(240,182,74,.28);outline-offset:6px;background:linear-gradient(rgba(14,46,40,.92),rgba(5,22,19,.95));box-shadow:0 0 50px -10px var(--a,#fff),0 22px 46px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .7s,transform .7s}
+#card::before{content:'';position:absolute;left:50%;top:-8px;width:14px;height:14px;margin-left:-7px;transform:rotate(45deg);background:var(--gold);box-shadow:0 0 16px 3px var(--a,#fff)}
+#card.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+#card h2{margin:0;font:700 clamp(21px,4.6vw,29px) 'Cinzel','Aref Ruqaa',Georgia,serif;letter-spacing:.12em;color:var(--gold);text-shadow:0 0 14px var(--a)}
+.orn{height:1px;margin:12px auto 12px;width:70%;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+#card p{margin:6px 0;font-size:20px;line-height:1.4;color:var(--soft)}
+#card #ct{font-style:italic;color:var(--a,#fff);text-shadow:0 0 12px var(--a)}
+#back{margin:10px 0 6px;padding:8px 18px;border:1px solid rgba(240,182,74,.6);border-radius:3px;background:rgba(240,182,74,.1);color:var(--gold);font:700 13px 'Cinzel','Reem Kufi',Georgia,serif;letter-spacing:.18em;cursor:pointer}
+@media (prefers-reduced-motion:reduce){.tag,#card,#hint{transition:none}.tag i{animation:none}}

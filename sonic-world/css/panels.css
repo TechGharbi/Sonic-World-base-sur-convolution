@@ -1,0 +1,17 @@
+/* Sonic World - Sound map and echo map panels */
+#spec{position:fixed;left:10px;top:88px;z-index:6;width:min(310px,46vw);display:none;background:linear-gradient(rgba(14,46,40,.95),rgba(5,22,19,.97));border:3px solid var(--gold);box-shadow:0 0 0 3px #04130f,0 0 24px -6px #f0b64a;padding:6px 8px 8px;font-family:'Pixelify Sans','Handjet',monospace;color:var(--gold)}
+body.work.sp #spec{display:block}body.talk #spec,body.dive #spec{visibility:hidden}
+#specT{font-size:13px;letter-spacing:.1em;display:flex;justify-content:space-between;gap:8px}
+#specB{position:relative;height:clamp(110px,24vh,190px);margin-top:4px;touch-action:none;cursor:ns-resize;border:2px solid rgba(240,182,74,.6)}
+#specC{position:static;inset:auto;width:100%;height:100%;display:block;background:#0a0a2a}
+#specB .ax{position:absolute;left:3px;font:normal 10px 'Pixelify Sans',monospace;color:#fff3d6;text-shadow:0 0 4px #000,0 0 4px #000;pointer-events:none}
+#ring{position:absolute;left:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border:5px solid #ffe27a;border-radius:50%;box-shadow:0 0 14px #ffe27a,inset 0 0 10px #ffe27a;pointer-events:none}
+#rbar{display:flex;gap:6px;margin-top:5px}#rbar .hb{padding:4px 10px;font-size:11px}
+#emap{position:fixed;left:10px;top:88px;z-index:6;width:min(310px,46vw);display:none;background:linear-gradient(rgba(14,46,40,.95),rgba(5,22,19,.97));border:3px solid var(--gold);box-shadow:0 0 0 3px #04130f,0 0 24px -6px #f0b64a;padding:6px 8px 8px;font-family:'Pixelify Sans','Handjet',monospace;color:var(--gold)}
+body.work.ep #emap{display:block}body.talk #emap,body.dive #emap{visibility:hidden}
+#emapT{font-size:13px;letter-spacing:.1em;display:flex;justify-content:space-between;gap:8px}
+#emapB{position:relative;height:clamp(84px,17vh,120px);margin-top:4px;touch-action:none;cursor:ew-resize;border:2px solid rgba(240,182,74,.6)}
+#emapC{position:static;inset:auto;width:100%;height:100%;display:block;background:#06141a}
+#emapB .ax{position:absolute;top:2px;font:normal 10px 'Pixelify Sans',monospace;color:#fff3d6;text-shadow:0 0 4px #000,0 0 4px #000;pointer-events:none}
+#eline{position:absolute;top:0;bottom:0;left:30%;width:5px;margin-left:-2px;background:#ffe27a;box-shadow:0 0 12px #ffe27a;pointer-events:none}
+#ebar{display:flex;gap:6px;margin-top:5px}#ebar .hb{padding:4px 10px;font-size:11px}

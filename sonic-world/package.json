@@ -1,0 +1,12 @@
+{
+  "name": "sonic-world",
+  "version": "13.0.0",
+  "private": true,
+  "description": "Sonic World - a 3D sky of islands that teaches how audio filters (convolution) clean up sound.",
+  "type": "commonjs",
+  "scripts": {
+    "start": "npx --yes serve .",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

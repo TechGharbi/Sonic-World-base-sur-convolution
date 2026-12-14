@@ -1,0 +1,15 @@
+/* Sonic World - Dive mode: inside-the-machine HUD and controls */
+body.dive #title,body.dive #card,body.dive #ask,body.dive #hint{display:none!important}
+body.dive .tag{opacity:0!important;pointer-events:none!important}
+#dive{margin:10px 6px 6px;padding:8px 18px;border:1px solid #ffe9a8;border-radius:3px;background:rgba(240,182,74,.28);color:#fff3d6;font:700 13px 'Cinzel','Reem Kufi',Georgia,serif;letter-spacing:.18em;cursor:pointer;box-shadow:0 0 14px -2px var(--a)}
+#hud{position:fixed;left:0;right:0;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:6;display:none;flex-direction:column;align-items:center;gap:9px;pointer-events:none;padding:0 10px}
+body.dive #hud{display:flex}
+#hud *{pointer-events:auto}
+#msg{max-width:min(720px,94%);text-align:center;font:italic 500 clamp(16px,2.6vw,20px)/1.3 'Alegreya','Amiri',Georgia,serif;color:#fff3d6;text-shadow:0 1px 8px #04130f,0 0 14px #04130f;pointer-events:none}
+#meters{display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:center;font:700 12px 'Cinzel','Reem Kufi',Georgia,serif;letter-spacing:.14em;color:#f0b64a;text-shadow:0 1px 6px #04130f}
+#meters i{display:inline-block;width:clamp(90px,18vw,150px);height:11px;margin-left:8px;vertical-align:middle;border:1px solid #f0b64a;background:rgba(5,22,19,.8)}
+#meters b{display:block;height:100%;width:0;transition:width .4s}
+#ctl{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;align-items:center}
+.hb{padding:8px 11px;border:1px solid rgba(240,182,74,.7);border-radius:3px;background:rgba(7,28,25,.9);color:#f0b64a;font:700 12px 'Cinzel','Reem Kufi',Georgia,serif;letter-spacing:.1em;cursor:pointer;box-shadow:0 0 12px -4px #f0b64a}
+.hb:focus-visible{outline:2px solid #fff;outline-offset:2px}
+#sg{color:#fff3d6;font:700 12px 'Cinzel','Reem Kufi',Georgia,serif;letter-spacing:.08em;min-width:128px;text-align:center;text-shadow:0 1px 6px #04130f}

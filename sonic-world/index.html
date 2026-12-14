@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sonic World</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Alegreya:ital,wght@0,500;1,500&family=Pixelify+Sans:wght@500;700&family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@700&family=Reem+Kufi:wght@500;700&family=Handjet:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/overview.css">
+<link rel="stylesheet" href="css/pip-dialog.css">
+<link rel="stylesheet" href="css/dive.css">
+<link rel="stylesheet" href="css/workshop.css">
+<link rel="stylesheet" href="css/rtl-arabic.css">
+<link rel="stylesheet" href="css/menu.css">
+<link rel="stylesheet" href="css/settings.css">
+<link rel="stylesheet" href="css/panels.css">
+<link rel="stylesheet" href="css/finale.css">
+</head>
+<body class="talk">
+<canvas id="c"></canvas><div id="tint"></div>
+<div id="title"><h1>Sonic World</h1><p>the islands have lost their voices</p></div>
+<div id="tags"></div>
+<div id="hint">drag to explore the skies &middot; tap an island to land</div>
+<div id="spec"><div id="specT"><span id="specN">SOUND MAP</span><span id="rHz"></span></div><div id="specB"><canvas id="specC" width="205" height="139"></canvas><i class="ax" style="top:0">6000 Hz</i><i class="ax" style="top:50%">3000 Hz</i><i class="ax" style="bottom:0">0 Hz</i><div id="ring"></div></div><div id="rbar"><button class="hb" id="rUp">&#9650; RING</button><button class="hb" id="rDn">&#9660; RING</button></div></div>
+<div id="emap"><div id="emapT"><span id="emapN">ECHO MAP</span><span id="eGap"></span></div><div id="emapB"><canvas id="emapC" width="300" height="110"></canvas><i class="ax" style="left:3px">0 s</i><i class="ax" style="right:3px">1 s</i><div id="eline"></div></div><div id="ebar"><button class="hb" id="eLt">&#9664;</button><button class="hb" id="eRt">&#9654;</button></div></div>
+<div id="card"><h2 id="cn"></h2><div class="orn"></div><p id="cp"></p><p id="ct"></p><button id="dive">ENTER THE SOUND ♪</button><button id="back">TAKE TO THE SKIES</button></div>
+<div id="start"><div id="mm" class="mbox"><button id="mCont" class="i18n">CONTINUE</button><button id="mNew" class="i18n">NEW GAME</button><button id="mSnd" class="i18n">SOUND</button></div><div id="mConf" class="mbox" style="display:none"><p class="i18n">Start over? Your saved progress will be erased.</p><button id="mYes" class="i18n">YES, START OVER</button><button id="mNo" class="i18n">NO, GO BACK</button></div><small>sound on for the full adventure</small></div>
+<div id="dlg" role="dialog" aria-live="polite" aria-label="Pip the Sound Sprite"><div id="nm">PIP</div><button id="skip">SKIP &#9656;&#9656;</button>
+<div id="dbox"><canvas id="por" width="16" height="16"></canvas><div id="txt"></div><span id="more">&#9660;</span></div>
+<div id="opts"><button id="go">Let's go!</button><button id="again">Tell me again</button></div></div>
+<button id="ask" aria-label="Talk to Pip again">?</button>
+<div id="hud"><div id="msg"></div><div id="meters"><span>CLARITY<i id="m1"><b></b></i></span><span>PUNCH<i id="m2"><b></b></i></span></div>
+<div id="ctl"><button class="hb" id="bPlay">&#10074;&#10074; PAUSE</button><button class="hb" id="bStep">STEP &#9656;</button><button class="hb" id="bSpd">SPEED &times;1</button>
+<button class="hb" id="bMinus">CLOUD &minus;</button><span id="sg"></span><button class="hb" id="bPlus">CLOUD +</button>
+<button class="hb" id="bView">PULL BACK</button><button class="hb" id="bOrig">&#9834; NOISY</button><button class="hb" id="bFilt">&#9834; FILTERED</button><button class="hb" id="bExit">BACK TO THE MACHINE</button></div></div>
+<div id="tools"><button id="gear" aria-label="Sound settings">&#9834;</button><button id="lang" aria-label="Language">العربية</button></div><div id="snd"><div id="sndbox"><div id="sndnm" class="i18n">SOUND SETTINGS</div><label class="srow"><span class="i18n">MASTER</span><input type="range" id="sMaster" min="0" max="100"><em></em></label><label class="srow"><span class="i18n">WIND</span><input type="range" id="sWind" min="0" max="100"><em></em></label><label class="srow"><span class="i18n">MUSIC</span><input type="range" id="sMusic" min="0" max="100"><em></em></label><label class="srow"><span class="i18n">EFFECTS</span><input type="range" id="sFx" min="0" max="100"><em></em></label><button id="sndBack" class="i18n">BACK</button></div></div><div id="win">&#9835; ISLAND SAVED! &#9835;</div><button id="finX" class="i18n">KEEP EXPLORING</button><button id="finR" class="i18n">♪ FINALE</button><div id="wsay"></div><div id="wk"><div id="wbtn"><button class="hb" id="hLook">SEE HOW IT WORKS</button><button class="hb" id="hPip">ASK PIP ?</button><button class="hb" id="hExit">LEAVE</button></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/core/scene.js"></script>
+<script src="js/i18n/translations-ar.js"></script>
+<script src="js/i18n/language.js"></script>
+<script src="js/world/island-data.js"></script>
+<script src="js/world/instruments.js"></script>
+<script src="js/world/islands.js"></script>
+<script src="js/world/bridges-and-dust.js"></script>
+<script src="js/core/camera-and-input.js"></script>
+<script src="js/pip/character.js"></script>
+<script src="js/audio/engine.js"></script>
+<script src="js/pip/dialogue.js"></script>
+<script src="js/audio/filters.js"></script>
+<script src="js/audio/island-sounds.js"></script>
+<script src="js/dive/stage.js"></script>
+<script src="js/dive/machine.js"></script>
+<script src="js/life/restoration.js"></script>
+<script src="js/workshop/scene.js"></script>
+<script src="js/workshop/island-life.js"></script>
+<script src="js/workshop/harp-island.js"></script>
+<script src="js/workshop/whistling-island.js"></script>
+<script src="js/workshop/echo-island.js"></script>
+<script src="js/workshop/controller.js"></script>
+<script src="js/workshop/spectrogram.js"></script>
+<script src="js/ui/menu-and-settings.js"></script>
+<script src="js/finale/finale.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

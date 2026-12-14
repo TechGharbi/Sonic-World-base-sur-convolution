@@ -1,0 +1,31 @@
+/* Sonic World - Colour tint, language button, Arabic / RTL overrides */
+#tint{position:fixed;inset:0;pointer-events:none;background:#5f7fae;mix-blend-mode:multiply;opacity:0;transition:opacity .6s}
+#lang{position:fixed;top:12px;right:12px;z-index:9;padding:6px 14px;background:rgba(7,28,25,.92);border:2px solid var(--gold);color:var(--gold);font:700 16px 'Pixelify Sans','Handjet','Reem Kufi',monospace;cursor:pointer;box-shadow:0 0 14px -3px #f0b64a}
+#lang:focus-visible{outline:2px solid #fff;outline-offset:2px}
+html[lang=ar] *{letter-spacing:0!important}
+html[lang=ar] body{direction:rtl}
+html[lang=ar] #lang{right:auto;left:12px;font-size:22px}
+html[lang=ar] #title h1{line-height:1.35}
+html[lang=ar] #title p{font-size:1.25em}
+html[lang=ar] #hint{font-size:1.25em}
+html[lang=ar] #nm{left:auto;right:20px;font-size:24px}
+html[lang=ar] #skip{right:auto;left:18px;font-size:19px}
+html[lang=ar] #more{right:auto;left:16px}
+html[lang=ar] #opts{right:auto;left:10px}
+html[lang=ar] #opts button{padding:7px 30px 7px 14px;text-align:right;font-size:clamp(24px,4vw,30px)}
+html[lang=ar] #opts button::before{left:auto;right:8px;content:'\25C0'}
+html[lang=ar] #txt{font-size:clamp(23px,4.2vw,31px);line-height:1.45}
+html[lang=ar] #wsay{font-size:clamp(19px,3vw,25px);line-height:1.4;padding:8px 16px}
+html[lang=ar] #msg{font-style:normal;font-size:clamp(20px,3vw,26px)}
+html[lang=ar] #cp,html[lang=ar] #ct{font-size:1.18em;line-height:1.6}
+html[lang=ar] .hb,html[lang=ar] #back,html[lang=ar] #dive{font-size:17px}
+html[lang=ar] #wbtn .hb{font-size:clamp(22px,3.2vw,26px)}
+html[lang=ar] #start p{font-size:clamp(28px,5.5vw,40px)}
+html[lang=ar] #start small{font-size:clamp(20px,3.4vw,26px)}
+html[lang=ar] #win{font-size:clamp(34px,7vw,66px)}
+html[lang=ar] .tag{font-size:1.2em}
+html[lang=ar] #title p,html[lang=ar] #ct,html[lang=ar] #cp{font-style:normal}
+html[lang=ar] #cn{font-size:1.45em;line-height:1.4}
+html[lang=ar] #cn span{font-size:.7em!important}
+html[lang=ar] #back,html[lang=ar] #dive{font-size:20px}
+body.dive #hud{display:none!important}
